@@ -1,16 +1,38 @@
 # Claude Code Skills Collection
 
-> **Original development by YAKKI team**
-> Refined and battle-tested through extensive multi-agent development workflows
+> **The only Claude Code skills built around multi-LLM committee consensus and Android device testing.**
+> For teams running multiple AI agents on production codebases.
 
-A comprehensive collection of 13 production-ready skills for [Claude Code](https://claude.ai/code) CLI. These skills were developed organically through real-world software engineering projects and have been refined based on analysis of hundreds of sources, community best practices, and multi-LLM committee reviews.
+A focused collection of 13 production-ready skills for [Claude Code](https://claude.ai/code) CLI. Unlike broad skill libraries with hundreds of commands, we prioritize **depth over breadth** — battle-tested workflows for multi-agent coordination, systematic debugging, and real device testing.
+
+## What Makes This Different
+
+| Feature | This Repo | Generic Collections |
+|---------|-----------|---------------------|
+| **Multi-LLM orchestration** | Spawn Gemini/Codex/Claude in parallel | Single-agent only |
+| **Committee code review** | 3-pass consensus eliminates hallucinations | Single-model review |
+| **Android device testing** | ADB debug broadcast, programmatic UI | Web automation only |
+| **Multi-agent coordination** | Lock files prevent race conditions | No coordination |
+| **Process enforcement** | Hard gates, mandatory tests | Loose guidelines |
+
+## Unique Skills (Found Nowhere Else)
+
+- **`/committee-audit`** — 3-pass multi-LLM code review with Divergence→Destruction→Construction pattern
+- **`/agents`** — Orchestrate Gemini, Codex, Claude, Qwen CLIs in parallel with PID tracking
+- **`/android`** — Programmatic device testing via ADB debug broadcasts (not coordinate tapping)
+
+## Enhanced Skills (Methodology + YAKKI Additions)
+
+Skills like `/debug`, `/tdd`, `/brainstorm`, `/planning` are **adapted from** [Anthropic superpowers](https://github.com/anthropics/claude-code/tree/main/superpowers) and [gstack](https://github.com/anthropics/anthropic-cookbook) with project-specific additions:
+- Multi-layer tracing (Android → Rust → SQLite)
+- AGENT_LOCKS.md coordination protocol
+- YAKKI verification matrix (Gradle/Cargo/npm)
 
 ## Features
 
-- **Production-tested**: Used daily in multi-agent development environment
-- **Language-agnostic**: Works with Kotlin, Rust, TypeScript, Python, and more
-- **Framework-agnostic**: Designed for any codebase structure
-- **Multi-agent ready**: Includes coordination patterns for parallel AI agents
+- **Multi-agent ready**: Lock files, parallel dispatch, committee consensus
+- **Production-tested**: Used daily in Android + Rust + React stack
+- **Process-oriented**: Hard gates prevent premature implementation
 - **Zero dependencies**: Just copy skill files to your `.claude/skills/` directory
 
 ## Skills Overview
